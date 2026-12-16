@@ -73,3 +73,41 @@ WHERE price BETWEEN 1000 AND 10000;
 `16.In
 SELECT * FROM products
 WHERE category_id IN (1, 2, 3);
+
+17.update 
+
+update products set price=1300 where pid=104;
+
+18.SUM 
+SELECT SUM(stockquantity)
+FROM products;
+
+19.AVG
+
+SELECT AVG(price)
+FROM products;
+
+20.MIN
+SELECT MIN(price)
+FROM products;
+
+21.MAX
+
+SELECT MAX(price)
+FROM products;
+
+22.COUNT
+SELECT COUNT(*) FROM products;
+
+23.GROUP BY
+
+SELECT category_id, COUNT(*) AS total_products
+FROM products
+GROUP BY category_id;
+
+24.HAVING
+
+SELECT category_id, COUNT(*) AS total_products
+FROM products
+GROUP BY category_id
+HAVING COUNT(*) > 1;
